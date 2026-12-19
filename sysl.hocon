@@ -2,12 +2,12 @@
 
 package {
   name    = "raylib-demo"
-  version = "0.1.0"
-  sysl    = "0.11.5"
+  version = "0.1.1"
+  sysl    = "0.22.0"
 }
 
 dependencies {
-  raylib { git = "github.com/sysl-lang/raylib", version = "0.1.0" }
+  raylib { git = "github.com/sysl-lang/raylib", version = "0.1.1" }
 }
 
 requires {
